@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Moneda</title>
+    <link rel="stylesheet" href="../static/conversor.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="caja-conversor">
+            <h1>Conversor de Moneda</h1>
+
+            <form method="POST" class="form-conversor">
+                <input type="number" name="monto" step="any" placeholder="Ingresa el monto" required>
+
+                <select name="tipo">
+                    <option value="dolares">De Soles a Dólares</option>
+                    <option value="soles">De Dólares a Soles</option>
+                </select>
+
+                <button type="submit" class="btn-convertir">Convertir</button>
+            </form>
+
+            {% if resultado %}
+            <div class="resultado">
+                <h2>Resultado: <span>{{ resultado }}</span></h2>
+            </div>
+            {% endif %}
+
+            <a href="/" class="btn-regresar">Regresar</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Promedio de Notas</title>
+    <link rel="stylesheet" href="../static/promedio.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="caja-promedio">
+            <h1>Calculadora de Promedio</h1>
+
+            <form method="POST" class="form-promedio">
+                <input type="number" name="nota1" step="any" placeholder="Nota 1" required>
+                <input type="number" name="nota2" step="any" placeholder="Nota 2" required>
+                <input type="number" name="nota3" step="any" placeholder="Nota 3" required>
+
+                <button type="submit" class="btn-calcular">Calcular Promedio</button>
+            </form>
+
+            {% if resultado %}
+            <div class="resultado">
+                <h2>Resultado: <span>{{ resultado }}</span></h2>
+            </div>
+            {% endif %}
+
+            <a href="/" class="btn-regresar">Regresar</a>
+        </div>
+    </div>
+</body>
+</html>

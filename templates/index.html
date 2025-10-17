@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTOS BACKEND - SENATI 2025</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="../static/img/senati.png" alt="Logo SENATI" class="logo">
+            <h1>Manual de Flask - SENATI</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Bienvenido al Manual de Flask - SENATI</h2>
+            <p>Selecciona una herramienta práctica para probar los ejemplos. Cada opción tiene un formulario y muestra el resultado dinámicamente.</p>
+        </section>
+
+        <!-- Tarjetas con accesos rápidos -->
+        <div class="grid">
+            <div class="card">
+                <h3>Calculadora</h3>
+                <p>Realiza operaciones básicas: suma, resta, multiplicación y división.</p>
+                <a href="{{ url_for('calculadora') }}" class="btn">Ir a Calculadora</a>
+            </div>
+
+            <div class="card">
+                <h3>Calculadora de IMC</h3>
+                <p>Calcula el Índice de Masa Corporal y clasifica el estado.</p>
+                <a href="{{ url_for('imc') }}" class="btn">Calcular IMC</a>
+            </div>
+
+            <div class="card">
+                <h3>Conversor de Moneda</h3>
+                <p>Convierte entre Soles y Dólares (tasa de ejemplo).</p>
+                <a href="{{ url_for('conversor') }}" class="btn">Convertir Moneda</a>
+            </div>
+
+            <div class="card">
+                <h3>Promedio de Notas</h3>
+                <p>Ingresa tres notas y calcula el promedio y el estado (Aprobado/Desaprobado).</p>
+                <a href="{{ url_for('promedio') }}" class="btn">Calcular Promedio</a>
+            </div>
+        </div>
+
+        <!-- Sección de instrucciones -->
+        <section class="info">
+            <h4>Instrucciones rápidas</h4>
+            <ul>
+                <li>Completa los formularios con valores numéricos válidos.</li>
+                <li>Si obtienes un error, revisa la consola donde ejecutas <code>python app.py</code>.</li>
+                <li>Para modificar estilos, edita <code>static/style.css</code> y recarga la página.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 SENATI - Carrera de Ingeniería de Software con IA | INSTRUCTOR: GUNAR CASTRO IÑIGO</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="../static/imc.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="caja-imc">
+            <h1>Calculadora de IMC</h1>
+
+            <form method="POST" class="form-imc">
+                <input type="number" name="peso" step="any" placeholder="Peso (kg)" required>
+                <input type="number" name="altura" step="any" placeholder="Altura (m)" required>
+
+                <button type="submit" class="btn-calcular">Calcular IMC</button>
+            </form>
+
+            {% if resultado %}
+            <div class="resultado">
+                <h2>Resultado: <span>{{ resultado }}</span></h2>
+            </div>
+            {% endif %}
+
+            <a href="/" class="btn-regresar">Regresar</a>
+        </div>
+    </div>
+</body>
+</html>
